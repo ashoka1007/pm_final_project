@@ -11,4 +11,4 @@ Watches it, and then the second. He "watches both," which means the recommendati
 Repeats weekly. The email becomes his routine entry point, and the original app is no longer part of the loop. (Inferred.)
 - **Core frustration, the exact moment the process feels most “broken”:** It exposes a trust gap. Tom, Marcus and Sam (UXR-10) all prefer human or peer recommendations to the algorithm. A curated email is the low-tech expression of that preference, and our recommendation engine (High-severity BUG-1091) is losing to it.
 - **The evidence, a specific quote or behavior from the research that proves this:** The larger inefficiency is on our side: Tom did the work of leaving, and we gained nothing from his taste, his time or his feedback.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** file:///Users/ashokvardhan.medam/Downloads/Spotlight_%20Future-State%20Journey.html
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/ashoka1007/pm_final_project/blob/main/02-discovery/spotlight-future-state.md
