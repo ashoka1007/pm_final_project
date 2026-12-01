@@ -1,51 +1,57 @@
-# StreamLine Spotlight: Future-State Journey
+Spotlight: Future-State Journey
+Handpicked collections within StreamLine. Restoring authority through human-led curation over mass-market scale.
 
-**From a 20-minute scroll to a trusted pick tonight**
+Persona: Tom, 52, former subscriber. Goal: spend an evening watching something good without hunting for it.
+1
+Day 0 · Win-back
+1. Re-engage
+User action
+Opens Spotlight win-back email with two handpicked films → sees a shelf, not a warehouse.
 
-**Strategy:** Restore brand authority and win back users by prioritizing human-led curation and restoration over mass-market scale.
+Internal state
+Skeptical but curious → hopeful the service is made for him again.
 
-## Persona
+Pain point addressed
+"Warehouse" catalog feeling → a human-picked pair signals taste and care.
 
-- **Persona:** A Wanderer: a StreamLine subscriber who opens the app now and then, browses trending rows and often leaves without watching.
-- **Goal:** Find a movie she's excited to watch tonight without spending 20 minutes scrolling.
-- **Today's friction:** None of the recommendations stand out. After 20 minutes of scrolling, she closes the app and puts on a DVD.
+2
+Day 0 · Tonight
+2. Choose
+User action
+Taps one curator-written pick → decides in minutes, without scrolling.
 
-## Timeline
+Internal state
+Relieved, unburdened → trusts a person with taste chose well.
 
-```
-0:00            0:30               Under 2 min         Next evening
-[1. Arrive] --> [2. Choose] -----> [3. Watch] -------> [4. Return]
- Relieved        Curious            Excited             Trusting
-```
+Pain point addressed
+Choice overload across 15,000 titles → a small shelf removes the hunt.
 
-## The 4 Stages
+3
+Day 0 · Evening
+3. Watch
+User action
+Presses play and resumes on any device → finishes what he starts.
 
-### 1. Arrive: Tonight's Spotlight
-- **User action:** Opens app to one hand-picked film with curator note → zero scrolling required.
-- **Internal state:** Braced for a slog, then relieved. Someone already filtered for her.
-- **Pain point addressed:** "None of the recommendations stand out." Human pick replaces generic algorithm rows.
+Internal state
+Absorbed, satisfied → credits StreamLine for a well-spent evening.
 
-### 2. Choose: Mood-based collections
-- **User action:** Browses a 10-title "Quiet Sunday" collection → small, intentional set of choices.
-- **Internal state:** Curious, not anxious. The choice feels manageable.
-- **Pain point addressed:** Choice overload from 15,000 titles and no way to browse by mood.
+Pain point addressed
+Lost evenings and unfinished films → one confident pick restores quality over volume.
 
-### 3. Watch: Commit and play
-- **User action:** Presses play within about two minutes → evening starts on StreamLine, not the shelf.
-- **Internal state:** Excited and confident she picked well.
-- **Pain point addressed:** The 20-minute scroll ending in app abandonment and a DVD.
+4
+Week 1+ · Habit
+4. Return
+User action
+Rates the film, follows the curator’s next collection → picks sharpen around him.
 
-### 4. Return: Weekly drop
-- **User action:** Next evening, opens a fresh curated drop shaped by what she loved → a reason to come back.
-- **Internal state:** Trusting. She expects something good waiting.
-- **Pain point addressed:** Eroding trust in the algorithm and the slide toward cancellation.
+Internal state
+Recognized, confident → sees StreamLine as his go-to again.
 
-## Competitive Advantages over the DVD Workaround
+Pain point addressed
+Repetitive "I’m not a genre" recommendations → curator voice broadens his taste.
 
-1. **Fresh discovery, not a fixed shelf:** Curated new picks → novelty without the risk of a bad choice.
-2. **About 2 minutes, not 20:** One trusted pick → her evening goes to watching, not searching.
-3. **It gets better over time:** Every watched pick teaches the curators → the DVD shelf never improves.
-
----
-
-*Timings (0:30, under 2 min, weekly drop) are design targets, not research findings. Source research: UXR-01, UXR-03, UXR-04, UXR-09, UXR-12; BUG-1091.*
+3 Competitive Advantages over the Manual Workaround
+One place: Pick and play in-app → no second service, email or payment.
+Every night: Always-on curated shelves → no running dry after two weekly films.
+Personal: Curator picks plus Tom’s ratings → recommendations tuned to him, not a list.
+Illustrative future state. Timing labels are assumptions; Stage 3 depends on fixing the resume-position and sync defects (BUG-1061, BUG-1058).
