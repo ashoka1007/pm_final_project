@@ -43,7 +43,7 @@ Minor Technical Debt (Low): Subtitle timing drifts on titles longer than 90 minu
 
 On severity: where a user interview showed more impact than the bug report’s rating, I raised it. Natural-language search is High here, not Medium, because it’s the main fallback when browsing fails. I kept autoplay at Medium even though one user muted their TV over it.
 - **Did the AI catch the specific moment of misery / pain point you found in Step 1?:** Yes: It caught the playback freeze, missing watchlist item, and loud autoplay.
-- **Did it smooth over a critical frustration into a generic bullet point?:** Some: It said users switched apps but left out that Raj gave up and opened YouTube after a minute of buffering.
+- **Did it smooth over a critical frustration into a generic bullet point?:** Some: It said users switched apps but left out that John gave up and opened YouTube after a minute of buffering.
 - **Did the AI try to suggest features or a roadmap despite the constraints?:** No
 - **Logic leak / hallucination #1 (e.g., “AI suggested a new search bar feature, roadmap leak”):** One cancellation can’t establish the main cause of churn.
 - **Logic leak / hallucination #2:** Claude bumped search from Medium to High based on an assumption.
