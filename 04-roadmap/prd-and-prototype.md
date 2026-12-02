@@ -14,4 +14,4 @@ W1. Any algorithmic personalisation or reordering of what's in the rail (A5). It
 
 ## Prompt-to-prototype sprint
 - **Where did the prototype reveal a gap in my PRD logic? (what I had to update):** no time to really dive for this..
-- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://github.com/KajoLaineINGKA/pm-final-project/blob/main/04-roadmap/spotlight-tv-prototype.html
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** 
