@@ -1,14 +1,11 @@
 # Competitive Analysis & Journey Map (Module 2)
 
 ## Responses
-- **Role, who are you solving for? (the specific user segment or profile):** A 52-year-old former subscriber who cancelled because the service stopped feeling like it was made for him.
-- **Goal, what is this user ultimately trying to achieve?:** To spend an evening watching something good without having to hunt for it.
-- **Friction, the main barrier (moment of misery) stopping them from succeeding:** He opened the app and found a catalog that had become "a warehouse," where "volume went up, quality of my evenings went down." Meanwhile a competitor emails him two hand-picked films a week, and he watches both.
-- **External tools, the outside platforms or tools the user is forced to use:** A competitor's weekly curated email (two hand-picked films).
-- **The process, the 3 to 5 manual steps the user takes to get the job done:** Receives the competitor's email. One message a week, with a small, fixed shelf of two films. (Documented.)
-Picks one of the two films. The choice is trivial because someone with taste has already done the filtering. (Inferred.)
-Watches it, and then the second. He "watches both," which means the recommendation converts to viewing every time. (Documented.)
-Repeats weekly. The email becomes his routine entry point, and the original app is no longer part of the loop. (Inferred.)
-- **Core frustration, the exact moment the process feels most “broken”:** It exposes a trust gap. Tom, Marcus and Sam (UXR-10) all prefer human or peer recommendations to the algorithm. A curated email is the low-tech expression of that preference, and our recommendation engine (High-severity BUG-1091) is losing to it.
-- **The evidence, a specific quote or behavior from the research that proves this:** The larger inefficiency is on our side: Tom did the work of leaving, and we gained nothing from his taste, his time or his feedback.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/ashoka1007/pm_final_project/blob/main/02-discovery/spotlight-future-state.md
+- **Role, who are you solving for? (the specific user segment or profile):** A discerning film lover who cancelled StreamLine because it felt like "a warehouse."
+- **Goal, what is this user ultimately trying to achieve?:** He wants a few trusted, hand-picked films that make his evenings better, not more choices.
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** He watched one action film, and his "Because you watched" row filled with three more sequels. That convinced him the algorithm sees a genre, not a person. A competitor now sends him two curated picks a week, and he watches both.
+- **External tools, the outside platforms or tools the user is forced to use:** A curated competitor streaming service that sends him two hand-picked films a week.
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** 1. Watches one action film on StreamLine. 2. Gets a "Because you watched" row full of sequels. 3. Loses trust in the algorithm. 4. Cancels StreamLine. 5. Subscribes to a curated service and watches both weekly picks.
+- **Core frustration, the exact moment the process feels most “broken”:** When the sequels fill his row, he realizes StreamLine sees a genre, not a person.
+- **The evidence, a specific quote or behavior from the research that proves this:** In UXR-04, Tom said "volume went up, quality of my evenings went down," cancelled, and now watches both of his curated service's weekly picks.
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://claude.ai/artifact/5PKxtyRUz2dmFKtwnFKUbY#page-dcb81aee8d83
