@@ -1,13 +1,61 @@
-# Problem Hook & Value Proposition (Module 1)
+# Problem Hook & Value Proposition
 
-## Responses
-- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** StreamLine Spotlight
-- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If StreamLine does nothing for 12 months, its most valuable viewers will keep leaving for curated services. Its huge library stops being an advantage and turns into a cluttered backup service people don't trust to help them find what to watch.
-- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** A film lover scrolls StreamLine for 20 minutes with nothing telling them what's worth watching, then searches Google or Reddit for recommendations because the app gives them no guidance.
-- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** StreamLine has the biggest library in streaming, but its most valuable viewers have to search Google and Reddit to find something worth watching, and they're canceling for curated services that do the choosing for them.
-- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** Spotlight is a curated movie space inside StreamLine that helps film lovers discover something great to watch without leaving the app to search Google or Reddit for ideas. It's urgent because churn is already rising among the viewers who care about discovery, and curated competitors are winning them over.
+## Module 1 · Product Thinking
 
-## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Yes. StreamLine is losing its most valuable viewers, and its biggest advantage, library size, has stopped working. That's a serious threat, not a minor inconvenience.
-- **Is the moment of misery a systemic problem or just an edge case?:** Systemic. Engagement is flat and churn is rising, which points to a discovery problem across the platform, not a few unhappy users.
-- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Mostly. Curation fixes the "too much choice, no guidance" problem. The open question is whether a niche cinema space can sit inside a mass-market app without confusing mainstream viewers.
+## Chosen initiative
+
+**StreamLine Spotlight**
+
+StreamLine is building a curated film-discovery space that gives discerning viewers fewer choices, stronger trust signals, and a clear reason to press Play.
+
+## Strategic crisis
+
+If StreamLine takes no action for 12 months, high-value viewers may continue to experience a library as a warehouse rather than a service. Choice overload and repetitive recommendations can push lapsed subscribers toward competing services or external recommendation sources, weakening retention and allowing competitors to own the role of trusted curator.
+
+**Business risk:** continued churn, lower engagement, weaker differentiation, and a catalog advantage that does not translate into user confidence.
+
+## Moment of misery
+
+A discerning film lover opens StreamLine intending to watch a movie, scrolls through a large catalog, encounters familiar or repetitive suggestions, and still cannot decide. The viewer may leave to search Google or a review site, ask friends, or abandon the evening altogether.
+
+The experience is frustrating not because the catalog is empty, but because the viewer has too many options and too little reliable guidance.
+
+## Problem hook
+
+**StreamLine has a large film library, but its most valuable viewers lose confidence after repetitive recommendations and prolonged browsing; without stronger curation and a clear trust signal, the company risks making its catalog advantage the reason users leave.**
+
+## Cold-read
+
+| Question | Assessment |
+|---|---|
+| Is the risk significant? | Yes. The problem affects valuable, potentially lapsed subscribers and threatens both retention and differentiation. |
+| Is the problem systemic or isolated? | Systemic. Large-catalog browsing, repetitive suggestions, and discovery friction can affect many low-engagement and lapsed viewers. |
+| Does the solution remove the obstacle? | Spotlight directly reduces the number of decisions and provides curator reasoning. Its success still needs to be validated through a controlled experiment. |
+| Is the scope investable? | Yes. The first release can be limited to eight films, concise labels, analytics events, and a controlled audience. |
+
+## Value proposition
+
+**For viewers who have too many choices and not enough trust, StreamLine Spotlight provides a small, human-curated collection with clear explanations—making it easier to choose a worthwhile evening film without leaving the product.**
+
+### Core benefits
+
+- **Fewer decisions:** the first experience presents eight relevant picks instead of an overwhelming catalog.
+- **More confidence:** each film has a short, specific explanation from a curator.
+- **Human taste:** curation communicates judgment that a genre or algorithm label alone may not provide.
+- **Lower switching behavior:** users do not need to check external sources before choosing.
+- **One focused bet:** validate whether curation improves browsing-to-play behavior and month-one retention.
+
+## Urgency
+
+The initiative should launch because the same catalog is already available but is not producing enough confidence or engagement. Human curation can be tested without committing to a large personalization platform. A three-week controlled release creates the smallest responsible path to evidence.
+
+## Hypothesis
+
+If StreamLine presents a small human-curated rail with specific explanations, viewers will make decisions faster and feel more confident, leading to higher browse-to-play and improved month-one retention without harming Power User engagement.
+
+## Proposed success metrics
+
+- **Primary:** month-one retention for new Wanderers exposed to Spotlight versus a control experience.
+- **Prototype:** browse-to-play rate from the curated rail.
+- **Guardrail:** Power User sessions per week should not decline by more than 5%.
+- **Quality guardrail:** every curator label must be accurate and complete.
