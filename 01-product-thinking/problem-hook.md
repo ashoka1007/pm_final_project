@@ -47,7 +47,7 @@ The experience is frustrating not because the catalog is empty, but because the 
 
 ## Urgency
 
-The initiative should launch because the same catalog is already available but is not producing enough confidence or engagement. Human curation can be tested without committing to a large personalization platform. A three-week controlled release creates the smallest responsible path to evidence.
+The initiative should launch because the catalog is already available but is not producing enough confidence or engagement. Human curation can be tested without committing to a large personalization platform. A three-week controlled release creates the smallest responsible path to evidence.
 
 ## Hypothesis
 
@@ -56,6 +56,6 @@ If StreamLine presents a small human-curated rail with specific explanations, vi
 ## Proposed success metrics
 
 - **Primary:** month-one retention for new Wanderers exposed to Spotlight versus a control experience.
-- **Prototype:** browse-to-play rate from the curated rail.
+- **Prototype:** browse-to-play rate.
 - **Guardrail:** Power User sessions per week should not decline by more than 5%.
 - **Quality guardrail:** every curator label must be accurate and complete.

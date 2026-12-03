@@ -8,7 +8,7 @@ This map identifies which StreamLine opportunities deserve roadmap attention by 
 
 ### 1. StreamLine Spotlight
 
-**Problem:** Lapsed subscribers and other discerning film lovers face a large catalog with weak signals of quality, while general recommendations become repetitive.
+**Problem:** Lapsed subscribers and discerning film lovers face a large catalog with weak signals of quality, while general recommendations become repetitive.
 
 **Job to be done:** Help a viewer choose one worthwhile film without spending the evening browsing.
 
@@ -27,7 +27,7 @@ This map identifies which StreamLine opportunities deserve roadmap attention by 
 
 **Strategic value:**
 
-- Protects the value of existing users and purchased subscriptions.
+- Protects the value of existing users and subscriptions.
 - Prevents the product team from misattributing playback friction to discovery.
 - Supports reliable experimentation by reducing unrelated defects.
 
@@ -67,4 +67,4 @@ The stronger output came from applying product judgment:
 
 ## Key takeaway
 
-The product manager owns the problem definition, strategic trade-offs, and decision criteria. AI accelerates analysis and execution, but it does not replace accountability for why a roadmap priority exists or whether it serves the business and the user.
+The product manager owns problem definition, strategic trade-offs, and decision criteria. AI accelerates analysis and execution, but it does not replace accountability for why a roadmap priority exists or whether it serves the business and the user.
